@@ -1,0 +1,7 @@
+services:
+  adminlte:
+    build: .
+    container_name: adminlte4
+    ports:
+      - "9700:80"
+    restart: unless-stopped
